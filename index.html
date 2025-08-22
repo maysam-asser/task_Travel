@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel</title>
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css.map">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!---start head-->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="imgs/logo.png" alt="Travel Logo" class="logo-img">
+            </a> <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">About</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Trips
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Action</a></li>
+                            <li><a class="dropdown-item" href="#">Another action</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#">Something else here</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link " aria-disabled="true">Destination</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link " aria-disabled="true">Contact Us</a>
+                    </li>
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                    <button class="btn" type="submit">Search</button>
+                    <button class="btn mx-2" type="submit">Login</button>
+
+                </form>
+            </div>
+        </div>
+    </nav>
+    <!---end head-->
+    <!---start swiper-->
+    <div id="carouselExampleCaptions" class="carousel slide">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+                aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="imgs/slider7.jpg" class="d-block w-100">
+                <div class="carousel-caption d-none d-md-block">
+                    <h3>Pyramids</h3>
+                    <p>We had such great time in egypt.</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="imgs/slider6.jpg" class="d-block w-100">
+                <div class="carousel-caption d-none d-md-block">
+                    <h3>Bangkok</h3>
+                    <p>We had such great time in bangkok.</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="imgs/slider5.jpg" class="d-block w-100">
+                <div class="carousel-caption d-none d-md-block">
+                    <h3>New York</h3>
+                    <p>We had such great time in new york.</p>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+    <!---end swiper-->
+    <!---start social icons-->
+    <div class="social-media-icons">
+        <i class="fa-brands fa-facebook mb-3"></i>
+        <i class="fa-brands fa-twitter mb-3"></i>
+        <i class="fa-brands fa-instagram mb-3"></i>
+        <i class="fa-brands fa-linkedin mb-3"></i>
+        <i class="fa-brands fa-youtube mb-3"></i>
+    </div>
+
+    <!---end social icons-->
+    <!---start accor-->
+    <div class="container">
+        <div class="accordion py-5" id="accordionExample">
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                        Cairo
+                    </button>
+                </h2>
+                <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        <strong>Cairo, the capital of Egypt, is a bustling metropolis known for its rich history and
+                            vibrant culture. It is home to the iconic Pyramids of Giza, the Sphinx, and the Egyptian
+                            Museum, which houses an extensive collection of ancient artifacts. The city offers a unique
+                            blend of modernity and tradition, with bustling markets, historic mosques, and lively street
+                            life. Visitors can explore the Nile River, enjoy traditional Egyptian cuisine, and
+                            experience the warmth of Egyptian hospitality.
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                        Bangkok
+                    </button>
+                </h2>
+                <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        <strong>Bangkok, the capital of Thailand, is a vibrant city known for its ornate shrines and
+                            bustling street life. The city is famous for its lively markets, delicious street food, and
+                            cultural landmarks such as the Grand Palace and Wat Phra Kaew. Visitors can explore the
+                            city's many neighborhoods, each with its own unique character, and experience the warmth and
+                            hospitality of the Thai people.
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                        New York
+                    </button>
+                </h2>
+                <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        <strong>New York City, often simply called New York, is the largest city in the United States.
+                            Known for its iconic landmarks such as Times Square, Central Park, and the Statue of
+                            Liberty, New York is a global hub for finance, culture, and entertainment. The city's
+                            diverse neighborhoods, world-class museums, and vibrant arts scene make it a must-visit
+                            destination for travelers.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!---end acc-->
+    <!---sec 3-->
+    <section class="destination">
+        <h2 class="main-title text-center mb-5">Popular Destinations</h2>
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="box">
+                        <img src="imgs/g1.png" class="img-fluid" alt="">
+                        <div class="box-text">
+                            <h4>Egypt</h4>
+                            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Exercitationem deserunt
+                                dignissimos quod amet temporibus ea cum rem sint distinctio! Quisquam?</p>
+                            <button class="btn rounded">Explore</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="box">
+                        <img src="imgs/g4.png" class="img-fluid" alt="">
+                        <div class="box-text">
+                            <h4>France
+                            </h4>
+                            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Exercitationem deserunt
+                                dignissimos quod amet temporibus ea cum rem sint distinctio! Quisquam?</p>
+                            <button class="btn rounded">Explore</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="box">
+                        <img src="imgs/g3.png" class="img-fluid" alt="">
+                        <div class="box-text">
+                            <h4>Dubai</h4>
+                            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Exercitationem deserunt
+                                dignissimos quod amet temporibus ea cum rem sint distinctio! Quisquam?</p>
+                            <button class="btn rounded">Explore</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="box">
+                        <img src="imgs/italy.png" class="img-fluid" alt="">
+                        <div class="box-text">
+                            <h4>Italy</h4>
+                            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Exercitationem deserunt
+                                dignissimos quod amet temporibus ea cum rem sint distinctio! Quisquam?</p>
+                            <button class="btn rounded">Explore</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="box">
+                        <img src="imgs/uk.png" class="img-fluid" alt="">
+                        <div class="box-text">
+                            <h4>UK</h4>
+                            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Exercitationem deserunt
+                                dignissimos quod amet temporibus ea cum rem sint distinctio! Quisquam?</p>
+                            <button class="btn rounded">Explore</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="box">
+                        <img src="imgs/us.png" class="img-fluid" alt="">
+                        <div class="box-text">
+                            <h4>US</h4>
+                            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Exercitationem deserunt
+                                dignissimos quod amet temporibus ea cum rem sint distinctio! Quisquam?</p>
+                            <button class="btn rounded">Explore</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="box">
+                        <img src="imgs/g6.png" class="img-fluid" alt="">
+                        <div class="box-text">
+                            <h4>Sweed</h4>
+                            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Exercitationem deserunt
+                                dignissimos quod amet temporibus ea cum rem sint distinctio! Quisquam?</p>
+                            <button class="btn rounded">Explore</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="box">
+                        <img src="imgs/pakistan.png" class="img-fluid" alt="">
+                        <div class="box-text">
+                            <h4>Pakistan</h4>
+                            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Exercitationem deserunt
+                                dignissimos quod amet temporibus ea cum rem sint distinctio! Quisquam?</p>
+                            <button class="btn rounded">Explore</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="box">
+                        <img src="imgs/india.png" class="img-fluid" alt="">
+                        <div class="box-text">
+                            <h4>India</h4>
+                            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Exercitationem deserunt
+                                dignissimos quod amet temporibus ea cum rem sint distinctio! Quisquam?</p>
+                            <button class="btn rounded">Explore</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!---sec 3-->
+    <!--Thanks 4-->
+    <section class="thanks">
+        <h2 class="main-title text-center mb-5">Thanks For</h2>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6">
+                    <div class="wrapper">
+                        <div class="overlay">
+                            <div class="text-thanks">
+                                <h4>All Thanks for</h4>
+                                <span>Director of UI/UX</span>
+                            </div>
+                        </div>
+                        <img src="imgs/team_1.jpg" class="img-fluid" alt="">
+
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="wrapper">
+                        <div class="overlay">
+                            <div class="text-thanks">
+                                <h4>All Thanks for</h4>
+                                <span>Director of UI/UX</span>
+                            </div>
+                        </div>
+                        <img src="imgs/team_2.jpg" class="img-fluid" alt="">
+
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="wrapper">
+                        <div class="overlay">
+                            <div class="text-thanks">
+                                <h4>All Thanks for</h4>
+                                <span>Director of UI/UX</span>
+                            </div>
+                        </div>
+                        <img src="imgs/team_3.jpg" class="img-fluid" alt="">
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--Thanks 4-->
+    <!--news-->
+    <section class="news py-5">
+        <h2 class="main-title text-center mb-5">World News For</h2>
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-12 col-md-6">
+                    <div class="wrapper-card d-flex justify-content-between">
+                        <div class="card-info">
+                            <h2>prodcast title</h2>
+                            <span>
+                                <i class="fa-solid fa-calender-days icon"></i>
+                                Wed, Oct 20th 2025
+                            </span>
+                            <p> Lorem </p>
+                            <div class="control">
+                                <div class="control-box">
+                                    <i class="fa-solid fa-clock"></i>
+                                    prodcast
+                                </div>
+                                <div class="control-box">
+                                    <i class="fa-solid fa-clock"></i>
+                                    35 Min.
+                                </div>
+                                <div class="control-box">
+                                    <i class="fa-solid fa-play"></i>
+                                    Play
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-img">
+                            <img src="imgs/package-1.jpg" alt="">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-12 col-md-6">
+                    <div class="wrapper-card d-flex justify-content-between">
+                        <div class="card-img special">
+                            <img src="imgs/package-2.jpg" alt="">
+                        </div>
+                        <div class="card-info">
+                            <h2>prodcast title</h2>
+                            <span>
+                                <i class="fa-solid fa-calender-days icon"></i>
+                                Wed, Oct 20th 2025
+                            </span>
+                            <p> Lorem </p>
+                            <div class="control">
+                                <div class="control-box">
+                                    <i class="fa-solid fa-clock"></i>
+                                    prodcast
+                                </div>
+                                <div class="control-box">
+                                    <i class="fa-solid fa-clock"></i>
+                                    5 Min.
+                                </div>
+                                <div class="control-box">
+                                    <i class="fa-solid fa-play"></i>
+                                    Play
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-12 col-md-6">
+                    <div class="wrapper-card d-flex justify-content-between">
+                        <div class="card-info">
+                            <h2>prodcast title</h2>
+                            <span>
+                                <i class="fa-solid fa-calender-days icon"></i>
+                                Wed, Oct 20th 2025
+                            </span>
+                            <p> Lorem ipsum dolor sit </p>
+                            <div class="control">
+                                <div class="control-box">
+                                    <i class="fa-solid fa-clock"></i>
+                                    prodcast
+                                </div>
+                                <div class="control-box">
+                                    <i class="fa-solid fa-clock"></i>
+                                    45 Min.
+                                </div>
+                                <div class="control-box">
+                                    <i class="fa-solid fa-play"></i>
+                                    Play
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-img">
+                            <img src="imgs/package-3.jpg" alt="">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-12 col-md-6">
+                    <div class="wrapper-card d-flex justify-content-between">
+                        <div class="card-img special">
+                            <img src="imgs/g2.png" alt="">
+                        </div>
+                        <div class="card-info">
+                            <h2>prodcast title</h2>
+                            <span>
+                                <i class="fa-solid fa-calender-days icon"></i>
+                                Wed, Oct 20th 2025
+                            </span>
+                            <p> Lorem </p>
+                            <div class="control">
+                                <div class="control-box">
+                                    <i class="fa-solid fa-clock"></i>
+                                    prodcast
+                                </div>
+                                <div class="control-box">
+                                    <i class="fa-solid fa-clock"></i>
+                                    55 Min.
+                                </div>
+                                <div class="control-box">
+                                    <i class="fa-solid fa-play"></i>
+                                    Play
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- End news section -->
+
+    <!-- Start join section -->
+    <section class="join py-5">
+        <h2 class="text-center main-title mb-5">Join Us</h2>
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="social-box">
+                        <h4>Subscribe Now</h4>
+                        <img src="imgs/linkedin.png" alt="">
+                        <a class="d-block" href="#">Go To Link</a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="social-box">
+                        <h4>Subscribe Now</h4>
+                        <img src="imgs/youtube.png" alt="">
+                        <a class="d-block" href="#">Go To Link</a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="social-box">
+                        <h4>Subscribe Now</h4>
+                        <img src="imgs/facebook.png" alt="">
+                        <a class="d-block" href="#">Go To Link</a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="social-box">
+                        <h4>Subscribe Now</h4>
+                        <img src="imgs/insta.png" alt="">
+                        <a class="d-block" href="#">Go To Link</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- End join section -->
+
+    <!-- Footer -->
+    <footer class="simple-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <p>Visit Us</p>
+                    <p>Take A Look</p>
+                    <p>Get In Touch</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Good Company</h4>
+                    <p>Services For All</p>
+                    <p>Provide Best Services</p>
+                    <p>You Will Be Better Than Before</p>
+                </div>
+                <div class="footer-book-img">
+                    <img src="imgs/book-img.png" alt="Book Image">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/all.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js.map"></script>
+</body>
+
+</html>
